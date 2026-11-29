@@ -24,3 +24,4 @@ Because this repository only shares modified mod files and guides (and **no game
 
 ## Disclaimer
 This project contains only modified `.pac` / mod files and documentation. You must supply your own legal copy of *Super Smash Bros. Brawl* to use it.
+You must have version 1.01 of the NTSC-U release
