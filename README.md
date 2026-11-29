@@ -14,7 +14,7 @@ Almost the entire roster has been heavily reworked and rebalanced, combining mov
 
 ## Roster Status
 * **Nearly All Other Fighters:** Heavily modified and rebalanced.
-* **Unchanged Fighters:** **Lucario**, **Olimar**, **Diddy Kong**, **Pikachu**, **Mr. Game & Watch**, and **R.O.B.** are left untouched.
+* **Unchanged Fighters:** **Lucario**, **Olimar**, **Diddy Kong**, **Pikachu**, **Pit** **Mr. Game & Watch**, and **R.O.B.** are left untouched.
 
 ## Installation (Dolphin Disc Extraction Method)
 Because this repository only shares modified mod files and guides (and **no game ISO or full original game files**), apply the pack onto your own copy of *Super Smash Bros. Brawl* as follows:
