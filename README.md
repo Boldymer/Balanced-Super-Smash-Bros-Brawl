@@ -10,8 +10,6 @@ Almost the entire roster has been heavily reworked and rebalanced, combining mov
 * **Meta Knight:** Adjustments to special move logic and subroutines (such as *Dimensional Cape* behavior) alongside broader balance updates.
 * **Mario:** Tweaks to *F.L.U.D.D.* water blast behavior (Article 3, `Special Offensive Collision` with `Damage=0`, size/knockback/windbox settings).
 * **Falco:** Modifications to *Blaster* laser projectiles and their associated article/collision parameters.
-* **Tripping / Slip Actions:** Adjustments to slip-related actions (`Slip`, `SlipDash`, `SlipTurn`) in `Fighter.pac` to address random tripping behavior.
-
 ## Roster Status
 * **Nearly All Other Fighters:** Heavily modified and rebalanced.
 * **Unchanged Fighters:** **Lucario**, **Olimar**, **Diddy Kong**, **Pikachu**, **Pit** **Mr. Game & Watch**, and **R.O.B.** are left untouched.
